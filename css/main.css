@@ -1,0 +1,78 @@
+#logo {
+    background: #455E73;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    margin-left: 8px;
+    padding: 10px;
+    width: 100%;
+}
+
+#logo h2 {
+    color: beige;
+    text-align: right;
+}
+
+.tit {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background-color: #455E73;
+    margin-bottom: 5px;
+    margin-top: 8px;
+    margin-left: 5px;
+    margin-right: 5px;
+    color: #fff;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.copyright {
+    background: #455E73;
+    color: #E6E5E5;
+    border-top: solid 2px #FF8507;
+    margin-right: -1px;
+    margin-left: -1px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 15px;
+ }
+
+.social-slide {
+    height: 38px;
+    width: 38px;
+    margin: 10px;
+    float: left;
+    -webkit-transition: all ease 0.03s;
+    -moz-transition: all ease 0.03s ;
+    -o-transition: all ease 0.03s ;
+    transition: all ease 0.03s ;
+}
+.social-slide:hover {
+    background-position: 0px -38px;
+    box-shadow: 0px 0px 4px 1px rgba(0,0,0,0.8);
+}
+.twitter-hover {
+    background-image: url('../images/icon/twitter-hover.png');
+    height: 38px;
+    width: 38px;
+    float: right;
+    margin-right: 55px;
+}
+.facebook-hover{
+    background-image: url('../images/icon/facebook-hover.png');
+    height: 38px;
+    width: 38px;
+    float: right;
+}
+.google-hover {
+    background-image: url('../images/icon/google-hover.png');
+    height: 38px;
+    width: 38px;
+    float: right;
+}
+.instagram-hover {
+    background-image: url('../images/icon/insta-hover.jpg');
+    height: 38px;
+    width: 38px;
+    float: right;
+}
